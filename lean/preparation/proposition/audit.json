@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty direction family places no equal-law constraints, and repeated directions do not affect the universal condition.",
+      "clause": "finite-oscillator-energy",
+      "conclusion": "The two state vectors are orthogonal with finite energy and have equal complete probability laws in every prescribed direction.",
+      "definitions": "Finite mean oscillator energy is membership in the simultaneous L2 form domains of position and momentum.",
+      "dependencies": "The squared L2 weights for x and Fourier frequency give the energy form. Equality of densities almost everywhere is equality of the full laws.",
+      "hypotheses": "Both states are unit complex L2 vectors. Each finite direction is a real chirp parameter or the pure position line.",
+      "nonvacuity": "Two distinct Hermite functions give finite-energy orthogonal states before measurement restrictions, and explicit partners exist for up to three lines.",
+      "quantifiers": "Every finite indexed family of real projective quadrature directions has one pair of state witnesses.",
+      "scope_and_credit": "Fang and Hou explicitly leave the finite-energy refinement open because their L2 repairs have no uniform derivative or moment estimates.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3fd797100fff0932406ac2c6d190301a147f05586abcc78f443f6506687b0a8d",
+  "repository": "lean4human/L4H-20261226-212639-D8A4-FiniteEnergyPauliPartnersForFiniteQuadratures",
+  "reviewer_operation": "site-review-QQIZhKAcubI-bCoANyGJwrXGR3wM2ItDd1285mRdm-4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The two weighted L2 predicates are the quadratic-form domain for mean oscillator energy. The Fourier weight uses angular momentum 2 pi times the cycle coordinate. Pure position and all nonposition lines are represented, because any nonzero momentum coefficient can first be divided out. Squared-amplitude equality almost everywhere means equality of the complete quadrature measures. The exact source question quantifies the family before its two orthogonal partners. The source L2 result does not ensure both weights.",
+  "source_digest": "efd5adf252f7d1f8ddb6cecbba7802f53f8810619b301ed2c0a89e91179f5bf0",
+  "target_id": "proposition"
+}
