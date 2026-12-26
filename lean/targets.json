@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261226-212639-D8A4-FiniteEnergyPauliPartnersForFiniteQuadratures",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "562aa6ff801439789095187298158b4c53bb148804a7e76f6fe0feb8350c0a7c",
+      "source": {
+        "revision": "431a598ec4a6add23d37e17535be4f15d56e6803",
+        "path": "README.md",
+        "sha256": "efd5adf252f7d1f8ddb6cecbba7802f53f8810619b301ed2c0a89e91179f5bf0",
+        "authors": [
+          "Xiang Fang",
+          "Shengzhao Hou"
+        ],
+        "locator": "Section 5.4, PDF p. 12, closing sentence, finite oscillator energy clause",
+        "prior_credit": "Fang and Hou posed this question. Their Theorem 1.1 establishes arbitrary finite-family ambiguity in L². The rational-slope construction of Andreys and Jaming and the three-direction result of Carmeli, Heinosaari, Schultz and Toigo give special cases."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every finite family of quadratures on one oscillator, do there exist two orthogonal unit vectors of finite mean oscillator energy with identical complete probability laws in every direction of the family?",
+          "title": "Finite-energy Pauli partners for any finite quadrature family",
+          "value": "Determines whether finite mean oscillator energy can make a finite list of complete quadrature laws sufficient for pure-state determination."
+        },
+        "zh": {
+          "statement": "对于单个振子的任意有限组正交分量测量，是否存在两个平均振子能量有限且彼此正交的单位态，使它们在组内每个方向上的完整概率分布都相同？",
+          "title": "任意有限组正交分量测量的有限能量泡利伙伴",
+          "value": "判定有限平均振子能量这一条件是否可以使有限组完整测量分布足以确定纯态。"
+        }
+      }
+    }
+  }
 }
