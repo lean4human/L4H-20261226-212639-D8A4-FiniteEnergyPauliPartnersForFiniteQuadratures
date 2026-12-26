@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Whether orthogonal partners can always be chosen with finite oscillator energy, or in the Schwartz class, remains open in this argument.",
+      "id": "finite-oscillator-energy",
+      "lean_fragment": "fangHouFiniteEnergy f ∧ fangHouFiniteEnergy g",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-431a598ec4a6add23d37e17535be4f15d56e6803",
+  "reading": {
+    "en": {
+      "contribution": "Determines whether finite mean oscillator energy can make a finite list of complete quadrature laws sufficient for pure-state determination.",
+      "credit": "Fang and Hou posed this question. Their Theorem 1.1 establishes arbitrary finite-family ambiguity in L². The rational-slope construction of Andreys and Jaming and the three-direction result of Carmeli, Heinosaari, Schultz and Toigo give special cases.",
+      "motivation": "The unrestricted proof uses an L² correction with a square wave and high modulations. Its estimates do not bound derivatives or position moments. The question imposes existence in the oscillator form domain without prescribing an energy cap.",
+      "statement": "For every finite family of quadratures on one oscillator, do there exist two orthogonal unit vectors of finite mean oscillator energy with identical complete probability laws in every direction of the family?",
+      "title": "Finite-energy Pauli partners for any finite quadrature family"
+    },
+    "zh": {
+      "contribution": "判定有限平均振子能量这一条件是否可以使有限组完整测量分布足以确定纯态。",
+      "credit": "问题由Xiang Fang 和 Shengzhao Hou在原论文提出。其定理 1.1 证明了 L² 中任意有限测量组的不唯一性。此前的有理斜率构造和任意三个方向的结果给出特例。",
+      "motivation": "原证明在 L² 中迭代修正态，所给估计不能控制导数或位置矩。这里问是否可以选择处于振子二次型定义域的两个态。",
+      "statement": "对于单个振子的任意有限组正交分量测量，是否存在两个平均振子能量有限且彼此正交的单位态，使它们在组内每个方向上的完整概率分布都相同？",
+      "title": "任意有限组正交分量测量的有限能量泡利伙伴"
+    }
+  },
+  "repository": "lean4human/L4H-20261226-212639-D8A4-FiniteEnergyPauliPartnersForFiniteQuadratures",
+  "review_scope": {
+    "boundary_cases": "Repeated directions repeat the same law equality. For an empty menu, normalized even and odd Gaussian-polynomial states give orthogonal partners of both regularity classes.",
+    "correspondence": {
+      "conclusion": "For every finite family of quadratures on one oscillator, do there exist two orthogonal unit vectors of finite mean oscillator energy with identical complete probability laws in every direction of the family?",
+      "correspondence": "Orthogonality and normalization use the L² inner product. Square integrability of x times the state and of angular frequency times the Fourier transform is equivalent to Q and P belonging to L² in the form sense. Equality of densities almost everywhere is equivalent to equality of all Borel probabilities.",
+      "definitions": "Each direction is expressed as Q or P+sQ up to a nonzero real scale. The law is the squared modulus of the corresponding position or chirped Fourier amplitude. The unitary Fourier normalization of Mathlib uses cycles, related to the paper's angular frequencies by a common invertible measure pushforward.",
+      "hypotheses": "The Hilbert space is complex L² of the real line. A direction is a nonzero real combination of Q and P. Finite mean oscillator energy means that Qf and Pf are in L² for each vector. The vectors may depend on the entire measurement family.",
+      "reviewer": "site-review-QQIZhKAcubI-bCoANyGJwrXGR3wM2ItDd1285mRdm-4",
+      "scope": "Section 5.4, PDF p. 12, closing sentence, finite oscillator energy clause",
+      "source_statement": "For every finite family of quadratures on one oscillator, do there exist two orthogonal unit vectors of finite mean oscillator energy with identical complete probability laws in every direction of the family?"
+    },
+    "dependencies": "Probability densities from Section 2 and Eq. (2.1), the change of direction in Lemma 2.2, and the distinction from the proof estimates in Proposition 4.3.",
+    "domains": "The Hilbert space is complex L² of the real line. A direction is a nonzero real combination of Q and P. Finite mean oscillator energy means that Qf and Pf are in L² for each vector. The vectors may depend on the entire measurement family.",
+    "nonvacuity": "A family with position, momentum, and arbitrary finite real slopes is in scope. The unrestricted L² result does not provide either regularity condition.",
+    "preparer": "site-publication-431a598ec4a6add23d37e17535be4f15d56e6803",
+    "reviewer": "site-review-QQIZhKAcubI-bCoANyGJwrXGR3wM2ItDd1285mRdm-4",
+    "source_sha256": "efd5adf252f7d1f8ddb6cecbba7802f53f8810619b301ed2c0a89e91179f5bf0",
+    "target_digest": "562aa6ff801439789095187298158b4c53bb148804a7e76f6fe0feb8350c0a7c"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Xiang Fang",
+      "Shengzhao Hou"
+    ],
+    "locator": "Section 5.4, PDF p. 12, closing sentence, finite oscillator energy clause",
+    "path": "README.md",
+    "prior_credit": "Fang and Hou posed this question. Their Theorem 1.1 establishes arbitrary finite-family ambiguity in L². The rational-slope construction of Andreys and Jaming and the three-direction result of Carmeli, Heinosaari, Schultz and Toigo give special cases.",
+    "revision": "431a598ec4a6add23d37e17535be4f15d56e6803",
+    "sha256": "efd5adf252f7d1f8ddb6cecbba7802f53f8810619b301ed2c0a89e91179f5bf0"
+  },
+  "source_digest": "efd5adf252f7d1f8ddb6cecbba7802f53f8810619b301ed2c0a89e91179f5bf0",
+  "sources": {
+    "README.md": {
+      "sha256": "efd5adf252f7d1f8ddb6cecbba7802f53f8810619b301ed2c0a89e91179f5bf0"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen MeasureTheory\n\nnoncomputable abbrev FangHouL2 := Lp ℂ 2 (volume : Measure ℝ)\n\nnoncomputable def fangHouChirp (s x : ℝ) : ℂ :=\n  Complex.exp (((s * x ^ 2 / 2 : ℝ) : ℂ) * Complex.I)\n\ntheorem fangHouChirp_memLp (s : ℝ) (f : FangHouL2) :\n    MemLp (fun x : ℝ => fangHouChirp s x * f x) 2 volume := by\n  have hc : Continuous (fangHouChirp s) := by\n    unfold fangHouChirp\n    fun_prop\n  refine (MeasureTheory.Lp.memLp f).congr_norm\n    (hc.aestronglyMeasurable.mul (MeasureTheory.Lp.aestronglyMeasurable f)) ?_\n  exact Filter.Eventually.of_forall fun x => by\n    rw [norm_mul, fangHouChirp, Complex.norm_exp_ofReal_mul_I, one_mul]\n\n/-- Position is none. A finite parameter s gives P + sQ, with frequency in cycles. -/\nnoncomputable def fangHouAmplitude (direction : Option ℝ) (f : FangHouL2) : FangHouL2 :=\n  match direction with\n  | none => f\n  | some s =>\n    MeasureTheory.Lp.fourierTransformₗᵢ ℝ ℂ\n      (MemLp.toLp (fun x : ℝ => fangHouChirp s x * f x) (fangHouChirp_memLp s f))\n\ndef fangHouSameLaw (direction : Option ℝ) (f g : FangHouL2) : Prop :=\n  (fun x : ℝ => ‖fangHouAmplitude direction f x‖ ^ (2 : ℕ)) =ᵐ[volume]\n    (fun x : ℝ => ‖fangHouAmplitude direction g x‖ ^ (2 : ℕ))\n\n/-- Form domain for finite mean oscillator energy. -/\ndef fangHouFiniteEnergy (f : FangHouL2) : Prop :=\n  MemLp (fun x : ℝ => (x : ℂ) * f x) 2 volume ∧\n    MemLp (fun ν : ℝ => ((2 * Real.pi * ν : ℝ) : ℂ) *\n      ((MeasureTheory.Lp.fourierTransformₗᵢ ℝ ℂ f : FangHouL2) ν)) 2 volume\n\n/-- Fang and Hou, arXiv:2612.01046v1, PDF page 12, finite oscillator energy question. -/\ndef wishpool_target_prop : Prop :=\n  ∀ (n : ℕ) (directions : Fin n → Option ℝ),\n    ∃ f g : FangHouL2,\n      ‖f‖ = 1 ∧ ‖g‖ = 1 ∧ inner ℂ f g = 0 ∧\n        fangHouFiniteEnergy f ∧ fangHouFiniteEnergy g ∧\n        ∀ j : Fin n, fangHouSameLaw (directions j) f g\n",
+    "state": "preparing",
+    "target_digest": "562aa6ff801439789095187298158b4c53bb148804a7e76f6fe0feb8350c0a7c"
+  },
+  "target_id": "proposition"
+}
